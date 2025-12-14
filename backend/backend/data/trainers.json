@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "John Fitness",
+    "specialization": "Weight Loss & Strength Training",
+    "experience": "5 Years",
+    "email": "john@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "Neha Wellness",
+    "specialization": "Yoga & Flexibility",
+    "experience": "4 Years",
+    "email": "neha@gmail.com"
+  }
+]

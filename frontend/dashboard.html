@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trainer Dashboard | FitPlanHub</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  
+    <header class="main-header">
+    <div class="header-content">
+      <h1>Trainer Dashboard</h1>
+      <p>Manage your fitness plans & subscribers</p>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="trainer.html">Profile</a>
+      <a href="login.html" class="logout">Logout</a>
+    </nav>
+  </header>
+
+  
+  <section class="dashboard">
+
+    
+    <div class="card fade-in">
+      <h2>👤 Trainer Info</h2>
+      <p><strong>Name:</strong> John Fitness</p>
+      <p><strong>Specialization:</strong> Weight Loss & Strength</p>
+      <p><strong>Experience:</strong> 5 Years</p>
+    </div>
+
+    
+    <div class="card fade-in delay-1">
+      <h2>📋 My Fitness Plans</h2>
+      <ul>
+        <li>Beginner Fitness Plan – 4 Weeks</li>
+        <li>Weight Loss Plan – 8 Weeks</li>
+        <li>Muscle Building Plan – 12 Weeks</li>
+      </ul>
+      <button class="primary-btn" id="addPlanBtn">➕ Add New Plan</button>
+    </div>
+
+    
+    <div class="card fade-in delay-2">
+      <h2>👥 Subscribers</h2>
+      <ul>
+        <li>Riya Sharma – Weight Loss Plan</li>
+        <li>Amit Verma – Beginner Fitness Plan</li>
+        <li>Neha Singh – Muscle Building Plan</li>
+      </ul>
+    </div>
+
+    
+    <div class="card stats fade-in delay-3">
+      <h2>📊 Dashboard Summary</h2>
+      <div class="stat-box">
+        <span>3</span>
+        <p>Total Plans</p>
+      </div>
+      <div class="stat-box">
+        <span>3</span>
+        <p>Total Subscribers</p>
+      </div>
+      <div class="stat-box active">
+        <p>Active Trainer</p>
+      </div>
+    </div>
+
+  </section>
+
+  
+  <section id="addPlanSection" style="display:none; max-width:500px; margin:40px auto;">
+    <form id="addPlanForm">
+      <h2>Add New Fitness Plan</h2>
+
+      <label>Plan Name</label>
+      <input type="text" name="title" required />
+
+      <label>Duration (weeks)</label>
+      <input type="number" name="duration" required />
+
+      <label>Difficulty</label>
+      <select name="level" required>
+        <option value="">Select Level</option>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+
+      <label>Price (₹)</label>
+      <input type="number" name="price" required />
+
+      <button type="submit" class="primary-btn">Create Plan</button>
+    </form>
+  </section>
+
+  
+  <footer>
+    <p>© 2025 FitPlanHub | Trainer Dashboard</p>
+  </footer>
+
+  
+  <script>
+    const addPlanBtn = document.getElementById("addPlanBtn");
+    const addPlanSection = document.getElementById("addPlanSection");
+    const addPlanForm = document.getElementById("addPlanForm");
+
+    addPlanBtn.addEventListener("click", () => {
+      addPlanSection.style.display = "block";
+      addPlanSection.scrollIntoView({ behavior: "smooth" });
+    });
+
+    addPlanForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("New plan added successfully (Demo)");
+      addPlanForm.reset();
+      addPlanSection.style.display = "none";
+    });
+  </script>
+
+</body>
+</html>

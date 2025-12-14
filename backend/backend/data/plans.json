@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "trainerId": 1,
+    "title": "Weight Loss Plan",
+    "duration": "8 Weeks",
+    "price": 999,
+    "level": "Beginner to Intermediate"
+  },
+  {
+    "id": 2,
+    "trainerId": 2,
+    "title": "Yoga & Flexibility Plan",
+    "duration": "6 Weeks",
+    "price": 799,
+    "level": "All Levels"
+  }
+]

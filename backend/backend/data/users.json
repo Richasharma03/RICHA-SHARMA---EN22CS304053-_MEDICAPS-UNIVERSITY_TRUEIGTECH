@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Riya Sharma",
+    "email": "riya@gmail.com",
+    "password": "riya123",
+    "role": "user"
+  },
+  {
+    "id": 2,
+    "name": "Amit Verma",
+    "email": "amit@gmail.com",
+    "password": "amit123",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "name": "John Fitness",
+    "email": "john@gmail.com",
+    "password": "john123",
+    "role": "trainer"
+  },
+  {
+    "id": 4,
+    "name": "Neha Wellness",
+    "email": "neha@gmail.com",
+    "password": "neha123",
+    "role": "trainer"
+  },
+  {
+    "id": 5,
+    "name": "rich",
+    "email": "wer@gmail.com",
+    "password": "123",
+    "role": "user"
+  },
+  {
+    "id": 6,
+    "name": "ganu",
+    "email": "gan@gmail.com",
+    "password": "111",
+    "role": "trainer"
+  },
+  {
+    "id": 7,
+    "name": "bai",
+    "email": "2@gmail.com",
+    "password": "21",
+    "role": "trainer"
+  },
+  {
+    "id": 8,
+    "name": "aadi",
+    "email": "a@b",
+    "password": "1",
+    "role": "trainer"
+  },
+  {
+    "id": 9,
+    "name": "sakshi",
+    "email": "yuu@gmail.com",
+    "password": "1",
+    "role": "user"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "planId": 1,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "planId": 2,
+    "status": "active"
+  }
+]
